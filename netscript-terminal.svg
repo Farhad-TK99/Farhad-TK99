@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="326" viewBox="0 0 900 326" role="img" aria-label="Farhad TK, NetScript CRT terminal">
+<defs><radialGradient id="screen"><stop stop-color="#18382c"/><stop offset="1" stop-color="#07110e"/></radialGradient><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3h4" stroke="#000" opacity=".23"/></pattern></defs>
+<rect x="1" y="1" width="898" height="324" rx="24" fill="#152026" stroke="#416257"/>
+<rect x="15" y="15" width="870" height="296" rx="17" fill="url(#screen)" stroke="#38765a"/>
+<path d="M16 62H884M16 262H884M614 63V262" stroke="#38765a"/>
+<g font-family="monospace"><circle cx="40" cy="39" r="5" fill="#8dffbf"/><circle cx="57" cy="39" r="5" fill="#ffd083"/><circle cx="74" cy="39" r="5" fill="#50756a"/>
+<text x="95" y="45" fill="#b8d8cc" font-size="16">netscript@github ~/profile</text><text x="851" y="45" text-anchor="end" fill="#8dffbf" font-size="15">● ONLINE</text>
+<text x="42" y="107" fill="#8dffbf" font-size="21">$ whoami</text><text x="39" y="172" fill="#dfffee" font-weight="bold" font-size="64">FARHAD TK</text><text x="42" y="211" fill="#b8d8cc" font-size="22">Python learner · NetScript</text><text x="42" y="241" fill="#ffd083" font-size="17">365 DAYS WITH PYTHON</text>
+<path d="M670 180v-73h12l45 53v-53h12v73h-12l-45-53v53zM755 107h57v12h-45v18h45v43h-57v-12h45v-19h-45z" fill="#8dffbf"/><text x="742" y="217" text-anchor="middle" font-size="15" fill="#b8d8cc">LEARN · BUILD · SHARE</text>
+<text x="42" y="292" fill="#8dffbf" font-size="17">$ python practice.py</text><rect x="256" y="278" width="10" height="18" fill="#8dffbf"/><text x="851" y="292" text-anchor="end" fill="#b8d8cc" font-size="15">UTF-8 / PYTHON 3</text></g>
+<rect x="16" y="16" width="868" height="294" rx="16" fill="url(#scan)"/></svg>
